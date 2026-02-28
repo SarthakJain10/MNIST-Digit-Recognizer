@@ -1,0 +1,24 @@
+# OS junk
+.DS_Store
+
+# Python
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Env files
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+
+# Editor
+.vscode/
